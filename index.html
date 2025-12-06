@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社Example</title>
+
+    <!-- Swiper（スライダー） -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- AOS（スクロールアニメーション） -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">株式会社Example</div>
+    <nav>
+        <ul>
+            <li><a href="#service">サービス</a></li>
+            <li><a href="#company">会社概要</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- ▶ Hero Section: スライダー -->
+<section class="hero">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide hero-slide slide1">
+                <div class="overlay">
+                    <h1>未来を創るテクノロジー</h1>
+                    <p>Technology for the Future</p>
+                </div>
+            </div>
+            <div class="swiper-slide hero-slide slide2">
+                <div class="overlay">
+                    <h1>ビジネスを加速させる</h1>
+                    <p>Accelerating Your Business</p>
+                </div>
+            </div>
+            <div class="swiper-slide hero-slide slide3">
+                <div class="overlay">
+                    <h1>信頼と品質のサービス</h1>
+                    <p>Quality You Can Trust</p>
+                </div>
+            </div>
+        </div>
+        <!-- スライダーナビ -->
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+
+<!-- ▶ Services -->
+<section id="service" class="section">
+    <h2 data-aos="fade-up">サービス</h2>
+    <div class="cards">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">Web開発</div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">システム設計</div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">クラウド導入支援</div>
+    </div>
+</section>
+
+
+<!-- ▶ Company -->
+<section id="company" class="section">
+    <h2 data-aos="fade-up">会社概要</h2>
+    <table data-aos="fade-up" data-aos-delay="200">
+        <tr><th>会社名</th><td>株式会社Example</td></tr>
+        <tr><th>所在地</th><td>東京都港区〇〇</td></tr>
+        <tr><th>代表者</th><td>山田 太郎</td></tr>
+        <tr><th>設立</th><td>2020年1月1日</td></tr>
+    </table>
+</section>
+
+
+<!-- ▶ Contact -->
+<section id="contact" class="section">
+    <h2 data-aos="fade-up">お問い合わせ</h2>
+    <form id="contactForm" data-aos="fade-up" data-aos-delay="200">
+        <input type="text" placeholder="お名前" required>
+        <input type="email" placeholder="メールアドレス" required>
+        <textarea placeholder="お問い合わせ内容" required></textarea>
+        <button type="submit">送信</button>
+    </form>
+</section>
+
+
+<footer>
+    © 2025 株式会社Example
+</footer>
+
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

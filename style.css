@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    z-index: 100;
+}
+
+header a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero Slider */
+.hero {
+    height: 100vh;
+}
+
+.hero-slide {
+    position: relative;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.slide1 { background-image: url('hero1.jpg'); }
+.slide2 { background-image: url('hero2.jpg'); }
+.slide3 { background-image: url('hero3.jpg'); }
+
+.overlay {
+    position: absolute;
+    bottom: 30%;
+    left: 10%;
+    color: white;
+}
+
+.overlay h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.section {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+form {
+    width: 300px;
+    margin: 0 auto;
+}
+
+button {
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111;
+    color: white;
+    margin-top: 80px;
+}
